@@ -1,6 +1,6 @@
 # Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+### DATE: 09-12-2026
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -10,26 +10,25 @@
 
 ## PROCEDURE:
 
-## Procedure for support removal
-### 1.	Select support removal from the list.
-### 2.	All the parts related to support removal are shown on the screen.
-### 3.	Select the parts in sequence in which they are shown.
-### 4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-### 5.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+### 1. Procedure for Support Removal
 
-## Procedure for UV Curing
-### 1.	Select UV curing from the list.
-### 2.	All the parts related to UV curing are shown on the screen.
-### 3.	Select the parts in sequence in which they are shown.
-### 4.	When the first part will be selected then it will open in the blank space on the left side of the screen.
-### 5.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+### 1. Open the Additive Manufacturing Post-Processing simulation module and select Support Removal from the main menu.
+### 2. Load the 3D-printed part model containing support structures into the workspace.
+### 3. Select the dissolve/chemical bath tank or mechanical removal tool in sequence.
+### 4. Run the simulation to dissolve or detach the support material until only the final geometry remains.
 
-## Procedure for heat treatment
-### 1.	Select heat treatment from the list.
-### 2.	All the parts related to heat treatment are shown on the screen.
-### 3.	Select the parts in sequence in which they are shown.
-### 4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-### 5.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+### 2. Procedure for UV Curing
+### 1. Select UV Curing from the process list.
+### 2. Load the cleaned resin-based 3D-printed part into the workspace.
+### 3. Select the UV Curing Machine and place the part inside the curing chamber.
+### 4. Set the exposure parameters and run the simulation to solidify and strengthen the final product.
+
+### 3. Procedure for Heat Treatment
+### 1. Select Heat Treatment from the process list.
+### 2. Load the 3D-printed metal/polymer part into the workspace.
+### 3. Select the Heat Treatment Oven, place the part inside, and close the chamber door.
+### 4. Run the thermal cycle simulation to relieve internal stresses and improve mechanical properties.
+
 
 ## OUTPUT :
 
@@ -47,8 +46,8 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+### Name:Seshan.B
+### Register Number:26011453
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
